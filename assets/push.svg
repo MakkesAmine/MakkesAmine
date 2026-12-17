@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90">
+<rect width="900" height="90" fill="#050505"/>
+<g font-family="Consolas,'Courier New',monospace" font-size="15">
+<text x="20" y="28" fill="#e11d2e">$</text><text x="38" y="28" fill="#fff" font-weight="bold">git push origin main</text>
+<text x="20" y="52" fill="#9a9a9a">Writing objects: 100% (done) — open to opportunities</text>
+</g>
+<rect x="20" y="62" width="860" height="12" fill="#1a1a1a"/>
+<rect x="20" y="62" width="0" height="12" fill="#e11d2e"><animate attributeName="width" values="0;860;860" keyTimes="0;.7;1" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
